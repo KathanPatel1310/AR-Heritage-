@@ -1,0 +1,54 @@
+{
+  "node": {
+    "625c64726765ed62dbeb03e8acf85cb86670f2f6": {
+      "workers": {
+        "app/trip-planner/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ctrip-planner.ts%22%2C%5B%22planTrip%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Cai-agent-onboarding.ts%22%2C%5B%22aiAgentOnboarding%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ccultural-chatbot.ts%22%2C%5B%22culturalChatbot%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/trip-planner/page": "action-browser"
+      }
+    },
+    "fd22f2acc0de6b1bc6d4d56d120c0c310b6c7846": {
+      "workers": {
+        "app/trip-planner/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ctrip-planner.ts%22%2C%5B%22planTrip%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Cai-agent-onboarding.ts%22%2C%5B%22aiAgentOnboarding%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ccultural-chatbot.ts%22%2C%5B%22culturalChatbot%22%5D%5D%5D&__client_imported__=true!",
+        "app/game/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Cai-agent-onboarding.ts%22%2C%5B%22aiAgentOnboarding%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ccultural-chatbot.ts%22%2C%5B%22culturalChatbot%22%5D%5D%5D&__client_imported__=true!",
+        "app/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Cai-agent-onboarding.ts%22%2C%5B%22aiAgentOnboarding%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ccultural-chatbot.ts%22%2C%5B%22culturalChatbot%22%5D%5D%5D&__client_imported__=true!",
+        "app/explore/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Cai-agent-onboarding.ts%22%2C%5B%22aiAgentOnboarding%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ccultural-chatbot.ts%22%2C%5B%22culturalChatbot%22%5D%5D%5D&__client_imported__=true!",
+        "app/monuments/[id]/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Car-interaction-guidance.ts%22%2C%5B%22getGuidance%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Cai-agent-onboarding.ts%22%2C%5B%22aiAgentOnboarding%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ccultural-chatbot.ts%22%2C%5B%22culturalChatbot%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/trip-planner/page": "action-browser",
+        "app/game/page": "action-browser",
+        "app/page": "action-browser",
+        "app/explore/page": "action-browser",
+        "app/monuments/[id]/page": "action-browser"
+      }
+    },
+    "f7da214ee5d8ec055e7deb2e1ee943727caa2b4b": {
+      "workers": {
+        "app/trip-planner/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ctrip-planner.ts%22%2C%5B%22planTrip%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Cai-agent-onboarding.ts%22%2C%5B%22aiAgentOnboarding%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ccultural-chatbot.ts%22%2C%5B%22culturalChatbot%22%5D%5D%5D&__client_imported__=true!",
+        "app/game/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Cai-agent-onboarding.ts%22%2C%5B%22aiAgentOnboarding%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ccultural-chatbot.ts%22%2C%5B%22culturalChatbot%22%5D%5D%5D&__client_imported__=true!",
+        "app/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Cai-agent-onboarding.ts%22%2C%5B%22aiAgentOnboarding%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ccultural-chatbot.ts%22%2C%5B%22culturalChatbot%22%5D%5D%5D&__client_imported__=true!",
+        "app/explore/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Cai-agent-onboarding.ts%22%2C%5B%22aiAgentOnboarding%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ccultural-chatbot.ts%22%2C%5B%22culturalChatbot%22%5D%5D%5D&__client_imported__=true!",
+        "app/monuments/[id]/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Car-interaction-guidance.ts%22%2C%5B%22getGuidance%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Cai-agent-onboarding.ts%22%2C%5B%22aiAgentOnboarding%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ccultural-chatbot.ts%22%2C%5B%22culturalChatbot%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/trip-planner/page": "action-browser",
+        "app/game/page": "action-browser",
+        "app/page": "action-browser",
+        "app/explore/page": "action-browser",
+        "app/monuments/[id]/page": "action-browser"
+      }
+    },
+    "c741087267cbe1e661f5a3c78b1a1b0773abfd7c": {
+      "workers": {
+        "app/monuments/[id]/page": "(action-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Car-interaction-guidance.ts%22%2C%5B%22getGuidance%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Cai-agent-onboarding.ts%22%2C%5B%22aiAgentOnboarding%22%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5Ckatha%5C%5CSIH%5C%5CARchitech_Final%5C%5CWeb_Components%5C%5Csrc%5C%5Cai%5C%5Cflows%5C%5Ccultural-chatbot.ts%22%2C%5B%22culturalChatbot%22%5D%5D%5D&__client_imported__=true!"
+      },
+      "layer": {
+        "app/monuments/[id]/page": "action-browser"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "VKJt0xSZ6lXANJAEDASuOc6jZUEl8tDvziNi3ieDhvU="
+}

@@ -1,0 +1,5 @@
+node_modules
+ .next
+ .env*
+ Web_Components/node_modules
+ Web_Components/.next
